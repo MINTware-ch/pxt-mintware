@@ -1,5 +1,5 @@
 {
-  "mintware|block": "Mintware",
+  "mintware|block": "MINTware",
   "{id:group}Servos": "Servos",
   "{id:group}Radio": "Radio",
   "mintware.servo180|block": "servo 180° sur %pin à %angle °",

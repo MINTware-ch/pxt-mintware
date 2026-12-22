@@ -25,7 +25,7 @@ enum MintPin {
 /**
  * MINTware blocks for servos and radio
  */
-//% color="#1A8A87" icon="" block="Mintware"
+//% color="#1A8A87" icon="" block="MINTware"
 //% groups='["Servos", "Radio"]'
 namespace mintware {
 
